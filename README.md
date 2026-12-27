@@ -2,277 +2,113 @@
 
 <div align="center">
 
+# Kashan Saeed
+
+### Full Stack Developer · Mobile & Web Products · Cloud Delivery
+
+Rawalpindi / Islamabad, Pakistan · **Open to relocation and remote opportunities**
+
 [![LinkedIn](assets/social-linkedin.svg)](https://www.linkedin.com/in/kashan-saeed-942548375)
 [![Email](assets/social-email.svg)](mailto:kashan.miankhel@gmail.com)
 [![GitHub](assets/social-github.svg)](https://github.com/kashan-miankhel14)
 [![TryHackMe](assets/social-tryhackme.svg)](https://tryhackme.com/p/kashanmiankhel922)
 [![Hack The Box](assets/social-hackthebox.svg)](https://app.hackthebox.com/profile/kashansaeed14)
 
-<br/>
-
-<img src="assets/typing.svg" alt="Engineering focus" />
-
 </div>
 
 ---
 
-## `whoami`
+## About
 
-I am a **Software Engineering graduate from FAST NUCES** focused on building systems that connect **business logic, backend engineering, databases, infrastructure, automation, and applied AI**.
+I build and ship production-minded software across **mobile, web, backend, cloud infrastructure, integrations, and security**. I care about the complete product: understanding the business workflow, building the system, releasing it to real users, and keeping it reliable after launch.
 
-My strongest work sits at the intersection of **enterprise software and platform engineering**: .NET and SQL Server business applications, cloud-native microservices, CI/CD and container platforms, Rust systems tooling, full-stack products, and AI features that operate inside real workflows.
+My current work is centered on the AEVOMD patient platform, where I own major parts of the mobile and web product surface rather than working on isolated features.
 
-I like understanding the whole system — not just one endpoint or one screen.
+## Current role
 
-```text
-Business Problem
-      ↓
-Domain / Workflow
-      ↓
-Backend + APIs
-      ↓
-SQL / Data
-      ↓
-Containers + CI/CD
-      ↓
-Cloud / Platform
-      ↓
-Observability + Security
-      ↓
-AI where it genuinely adds value
-```
+| | |
+|---|---|
+| **Role** | Full Stack Developer |
+| **Company** | AEVOMD / ENCS Networks |
+| **Location** | Rawalpindi / Islamabad, Pakistan |
+| **Since** | 2 November 2026 |
+| **Availability** | Open to relocation and remote opportunities |
 
-### What I bring
+AEVOMD is a sister company of ENCS Networks. My work includes:
 
-- **Enterprise engineering:** .NET, SQL Server, stored procedures, reporting, reconciliation, business workflows
-- **Backend & distributed systems:** REST APIs, microservices, auth, messaging/realtime patterns, service boundaries
-- **Cloud & DevOps:** Docker, Kubernetes, GitHub Actions, AWS architecture, Helm, Terraform, Ansible, monitoring
-- **Systems engineering:** Rust, async execution, DAG scheduling, Docker orchestration, gRPC, WebSockets, caching
-- **Applied AI:** RAG, local LLMs, agent/tool workflows, NLP prioritization, forecasting pipelines
-- **Security mindset:** authentication, authorization, secret handling, mTLS/HMAC, secure configuration, static analysis
+- Built the **AEVOMD patient mobile application end to end** with React Native and Expo for both Android and iOS, including release workflows through Google Play Console and App Store Connect.
+- Built the **patient portal website** and the internal **admin application** for Android and iOS; the admin app is currently used internally through TestFlight.
+- Own the mobile application surface and contribute to the admin web portal, including the **SDR, nutrition, and EMR doctor modules**.
+- Integrated Microsoft Teams capabilities inside the app using **Azure Communication Services**, alongside Twilio, Sanas, Firebase notifications, Stripe, Square, and Microsoft Teams workflows.
+- Worked with **Azure VMs, Azure Blob Storage, Cloudinary, MongoDB, application security, validation, and deployment operations**.
+- Set up the organization’s Google Play developer account and built self-hosted GitHub Actions runners on Azure VMs when hosted-runner credits ran out.
+- Work across product, engineering, reviews, leads, and marketing workflows with strong knowledge of the business domain.
 
----
-
-## ⚙️ Engineering Stack
+## Core stack
 
 <div align="center">
 
-<img src="assets/skills.svg" alt="Primary technology stack" />
-
-<br/><br/>
-
-![SQL Server](assets/badge-sql-server.svg)
-![Dapper](assets/badge-dapper.svg)
-![REST APIs](assets/badge-rest-apis.svg)
-![SignalR](assets/badge-signalr.svg)
-![Helm](assets/badge-helm.svg)
-![Prometheus](assets/badge-prometheus.svg)
-![Grafana](assets/badge-grafana.svg)
-![Ollama](assets/badge-ollama.svg)
-![LightGBM](assets/badge-lightgbm.svg)
-![WebSockets](assets/badge-websockets.svg)
+<img src="assets/skills.svg" alt="Technology stack" />
 
 </div>
 
----
+**Mobile:** React Native, Expo, Expo Go, TypeScript, JavaScript, Swift, Kotlin, APK, AAB, IPA
+**Web & backend:** React, Next.js, Node.js, .NET, C#, Python, REST APIs, SQL
+**Cloud & delivery:** Microsoft Azure, Azure VMs, Azure Blob Storage, Docker, GitHub Actions, self-hosted runners, CI/CD
+**Data & integrations:** MongoDB, Firebase, Cloudinary, Twilio, Sanas, Azure Communication Services, Microsoft Teams, Stripe, Square
+**AI & workflow:** AI agents, LLM integrations, Grok, Claude, Linear, Microsoft Excel
+**Security:** secure configuration, authentication and authorization, validation, secrets handling, and security-minded delivery
 
-# 🚀 Featured Engineering
+## Selected builds
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### AEVOMD patient platform — private product
 
-### ⚡ [RustPipe](https://github.com/kashan-miankhel14/RusPipe)
-**Self-hosted CI/CD pipeline engine in Rust**
+End-to-end patient mobile product for Android and iOS, plus the patient web portal, internal admin app, and contributions to the admin web portal. Includes communications, notifications, payments, cloud storage, business workflows, and production release ownership.
 
-Pipeline-as-code with local and Docker execution, DAG-based scheduling, live WebSocket logs, persistence, artifact caching, secret masking, GitHub status checks, and distributed runner work with gRPC/mTLS.
+### MobShop — private product venture
 
-`Rust` `Tokio` `Docker` `Axum` `WebSockets` `SQLite` `gRPC` `mTLS`
+Co-built a complete desktop product for real-world mobile-shop operations, covering inventory, serialized and IMEI stock, purchasing, sales, returns, accounting, reporting, and voice-assisted workflows.
 
-</td>
-<td width="50%" valign="top">
+### [RustPipe](https://github.com/kashan-miankhel14/RusPipe)
 
-### 🏢 [PMT](https://github.com/kashan-miankhel14/pmt-internship)
-**Enterprise project-management platform**
+A self-hosted CI/CD pipeline engine in Rust with pipeline-as-code, local and Docker execution, DAG scheduling, WebSocket logs, persistence, artifact caching, secret masking, GitHub status checks, and distributed runner work.
 
-.NET Clean Architecture API with SQL Server/Dapper, secure authentication, migrations, SignalR, Next.js client, testing, configuration hardening, and an AI/RAG integration boundary.
+### [PMT](https://github.com/kashan-miankhel14/pmt-internship)
 
-`.NET` `C#` `SQL Server` `Dapper` `Next.js` `SignalR` `RAG`
+An enterprise project-management platform with a .NET Clean Architecture API, SQL Server/Dapper, secure authentication, migrations, SignalR, Next.js, testing, and an AI/RAG integration boundary.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### [ULink](https://github.com/kashan-miankhel14/ulink-internship)
 
-### ☁️ [FairGig](https://github.com/kashan-miankhel14/FairGig)
-**Cloud-native microservices + DevOps platform**
+A full-stack communication and workspace product combining a Next.js web application and .NET MAUI mobile client with MongoDB-backed features, authentication, realtime patterns, and file workflows.
 
-Seven-service application with FastAPI/Node services, Dockerized local orchestration, GitHub Actions CI, Kubernetes/Helm assets, AWS infrastructure work, and Prometheus/Grafana observability configuration.
+## Engineering strengths
 
-`Microservices` `Docker` `Kubernetes` `AWS` `GitHub Actions` `Helm`
-
-</td>
-<td width="50%" valign="top">
-
-### 💬 [ULink](https://github.com/kashan-miankhel14/ulink-internship)
-**Full-stack communication/workspace product**
-
-Internship repository combining a Next.js web application and .NET MAUI mobile client, with MongoDB-backed application features, authentication, realtime/event patterns, file workflows, and production-minded project organization.
-
-`Next.js` `.NET MAUI` `MongoDB` `Firebase` `Realtime` `Full Stack`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [AutoReturn](https://github.com/kashan-miankhel14/AutoReturn)
-**Desktop AI productivity system**
-
-Co-developed AI intelligence hub with message/task prioritization, NLP-based scoring, local-model integration, automation workflows, and productivity-oriented backend logic.
-
-`Python` `PySide6` `NLP` `Ollama` `Automation` `AI`
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 [Pharma Demand Forecasting](https://github.com/kashan-miankhel14/pharma-demand-forecasting-internship)
-**Production-shaped ML forecasting pipeline**
-
-Validated monthly aggregation, leakage-aware multi-horizon forecasting with LightGBM, feature engineering, CLI tooling, synthetic test data, and a FastAPI serving layer.
-
-`Python` `LightGBM` `FastAPI` `Forecasting` `Feature Engineering`
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧭 How I Think About Engineering
-
-<table>
-<tr>
-<td align="center" width="25%"><b>01</b><br/><b>Understand the domain</b><br/><sub>Model the real workflow before writing abstractions.</sub></td>
-<td align="center" width="25%"><b>02</b><br/><b>Design clear boundaries</b><br/><sub>Keep business logic, data, infrastructure, and integrations understandable.</sub></td>
-<td align="center" width="25%"><b>03</b><br/><b>Automate delivery</b><br/><sub>Build, test, containerize, observe, and secure the path to production.</sub></td>
-<td align="center" width="25%"><b>04</b><br/><b>Use AI deliberately</b><br/><sub>Integrate intelligence into systems where it improves the workflow.</sub></td>
-</tr>
-</table>
-
----
-
-## 💼 Experience Snapshot
-
-### **Software Engineering Intern — UDL Distribution (Pvt.) Ltd.** `2026`
-Worked across **enterprise reporting, SQL Server, .NET applications, FBR/tax reconciliation, project-management tooling, communication software, CI/CD, and internal AI/RAG experimentation**.
-
-Selected work included:
-- Building and debugging SQL Server reporting logic and stored procedures tied to operational sales workflows
-- Working on .NET business applications and production-facing enterprise processes
-- Designing reconciliation workflows for company and FBR taxation data
-- Contributing to PMT and ULink full-stack systems
-- Exploring RAG/local-model integration over enterprise data and workflow actions
-
-### **Backend Developer Intern — DevsInc** `2025–2026`
-Worked with **Python backend development, AI-agent patterns, Google Ads API integrations, API endpoints, and Logfire telemetry/observability**.
-
----
-
-## 🧩 More Projects & Technical Work
-
-<details>
-<summary><b>Open the broader engineering portfolio</b></summary>
-<br/>
-
-| Area | Repository | What it demonstrates |
+| Product ownership | Systems thinking | Delivery mindset |
 |---|---|---|
-| Microservices | [9-Micorservices-BookStore](https://github.com/kashan-miankhel14/9-Micorservices-BookStore) | Service decomposition, APIs, containers, orchestration concepts |
-| Systems / Linux | [rustwatch](https://github.com/kashan-miankhel14/rustwatch) | Rust systems experimentation and Linux-oriented tooling |
-| Enterprise SQL | [SQL Reporting & Reconciliation](https://github.com/kashan-miankhel14/sql-reporting-reconciliation-internship) | Reporting logic, SQL workflow analysis, reconciliation |
-| Tax / ERP | [FBR SQL Reconciliation](https://github.com/kashan-miankhel14/fbr-sql-reconciliation-internship) | Enterprise reconciliation and taxation data workflows |
-| Legacy Systems | [UNIX V6 Technical Assessment](https://github.com/kashan-miankhel14/Unix-v6src) | Static analysis, architecture assessment, technical debt and modernization analysis |
-| Kubernetes | [Kubernetics](https://github.com/kashan-miankhel14/Kubernetics) | Kubernetes learning and orchestration exercises |
-| Containers | [Docker](https://github.com/kashan-miankhel14/Docker) | Docker-focused implementation and learning work |
-| Full Stack | [TaskFlow](https://github.com/kashan-miankhel14/TaskFlow) | Application architecture and frontend/backend integration |
-| Product / Design | [PharmaScan Design](https://github.com/kashan-miankhel14/pharmascan-design-internship) | Design and product-analysis work |
-| Supplier Systems | [DBSV2 Supplier App](https://github.com/kashan-miankhel14/dbsv2-supplier-app-internship) | Supplier-system analysis and product/process thinking |
+| Translate business workflows into usable products | Connect mobile, web, APIs, data, cloud, and integrations | Build, validate, secure, deploy, and support the result |
+| Comfortable owning a feature or an entire application surface | Understand trade-offs across product and infrastructure | Automate releases and keep environments practical |
 
-</details>
+## Security and learning archive
 
----
-
-## 🛡️ Security Foundation
-
-Security is part of how I build software rather than a separate identity I bolt on later.
-
-- **ISC2 Certified in Cybersecurity (CC)**
-- Training/labs across **TryHackMe** and **Hack The Box**
-- Practical familiarity with **Nmap, Burp Suite, Wireshark, Metasploit, FFUF/Gobuster**
-- Secure engineering work involving **JWT/auth boundaries, secret handling, HMAC verification, RBAC concepts, mTLS, configuration validation, static analysis, and security documentation**
-
-<details>
-<summary><b>Security learning repositories</b></summary>
-<br/>
-
-- [Jr-Penetration-testing](https://github.com/kashan-miankhel14/Jr-Penetration-testing)
-- [Bug-Bounty-Hackthebox](https://github.com/kashan-miankhel14/Bug-Bounty-Hackthebox)
-- [Intro-To-Penetration-Testing_HackTheBox](https://github.com/kashan-miankhel14/Intro-To-Penetration-Testing_HackTheBox)
-- [Introduction-to-CyberSecurity-ISC2](https://github.com/kashan-miankhel14/Introduction-to-CyberSecurity-ISC2)
-- [Linux-Fudamentals_Hack-the-Box](https://github.com/kashan-miankhel14/Linux-Fudamentals_Hack-the-Box)
-
-</details>
-
----
-
-## 🎓 Education & Credentials
-
-**BS Software Engineering — FAST NUCES**  
-Software engineering, architecture, distributed systems, databases, software re-engineering, cloud/DevOps, security, and applied AI project work.
-
-**ISC2 Certified in Cybersecurity (CC)**
-
----
-
-## 📊 GitHub
+- [Security notes](notes/)
+- [Tool references](tools/)
+- [CTF and penetration-testing writeups](writeups/)
+- [Certificates and achievements](certificates/)
 
 <div align="center">
 
-<img height="170" src="assets/github-stats.svg" alt="Kashan's GitHub stats" />
+<img height="170" src="assets/github-stats.svg" alt="Kashan's GitHub statistics" />
 <img height="170" src="assets/top-languages.svg" alt="Top languages" />
 
-<br/>
+<br />
 
-<img src="assets/github-streak.svg" alt="GitHub streak" />
+<img src="assets/github-streak.svg" alt="GitHub contribution streak" />
 
-</div>
+### Building useful systems, shipping real products, and staying curious.
 
----
+**Pakistan 🇵🇰 · Open to relocation · Open to serious engineering opportunities**
 
-## 🎯 Roles I’m Built For
-
-<div align="center">
-
-![Software Engineer](assets/role-software-engineer.svg)
-![Backend .NET](assets/role-backend-dotnet.svg)
-![Enterprise Systems](assets/role-enterprise-systems.svg)
-![DevOps Cloud](assets/role-devops-cloud.svg)
-![Platform Engineering](assets/role-platform-engineering.svg)
-![Applied AI](assets/role-applied-ai.svg)
-
-</div>
-
-I am especially interested in teams where I can grow across **enterprise/backend engineering, cloud infrastructure, platform/DevOps, and intelligent systems** rather than being boxed into a single tool.
-
----
-
-<div align="center">
-
-### Build systems. Understand the business. Automate the boring parts. Keep the architecture honest.
-
-**Pakistan 🇵🇰 · Open to engineering opportunities and serious technical collaboration**
-
-<br/>
+<br />
 
 [![LinkedIn](assets/social-linkedin.svg)](https://www.linkedin.com/in/kashan-saeed-942548375)
 [![Email](assets/social-email.svg)](mailto:kashan.miankhel@gmail.com)
