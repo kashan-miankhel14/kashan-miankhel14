@@ -14,6 +14,8 @@ Rawalpindi / Islamabad, Pakistan · **Open to relocation and remote opportunitie
 [![TryHackMe](assets/social-tryhackme.svg)](https://tryhackme.com/p/kashanmiankhel922)
 [![Hack The Box](assets/social-hackthebox.svg)](https://app.hackthebox.com/profile/kashansaeed14)
 
+[Download my resume](Kashan_Resume.pdf)
+
 </div>
 
 ---
