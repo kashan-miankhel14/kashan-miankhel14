@@ -2,20 +2,45 @@
   <title id="title">Verified build impact at AEVOMD / ENCS Networks</title>
   <rect width="1000" height="126" rx="10" fill="#0f172a"/>
   <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-    <text x="100" y="52" font-size="28" font-weight="700" fill="#38bdf8">2</text>
-    <text x="100" y="78" font-size="11" fill="#cbd5e1">iOS + Android apps</text>
-    <text x="100" y="98" font-size="10" fill="#94a3b8">shipped from first commit</text>
-    <text x="300" y="52" font-size="28" font-weight="700" fill="#38bdf8">600+</text>
-    <text x="300" y="78" font-size="11" fill="#cbd5e1">commits in ~8 weeks</text>
-    <text x="300" y="98" font-size="10" fill="#94a3b8">patient, admin, web, lead-gen</text>
-    <text x="500" y="52" font-size="28" font-weight="700" fill="#38bdf8">550+</text>
-    <text x="500" y="78" font-size="11" fill="#cbd5e1">PRs on MERN platform</text>
-    <text x="500" y="98" font-size="10" fill="#94a3b8">co-built with 1 engineer</text>
-    <text x="700" y="52" font-size="28" font-weight="700" fill="#38bdf8">10</text>
-    <text x="700" y="78" font-size="11" fill="#cbd5e1">written specs &amp; runbooks</text>
-    <text x="700" y="98" font-size="10" fill="#94a3b8">CRM, security, releases</text>
-    <text x="900" y="52" font-size="28" font-weight="700" fill="#38bdf8">EN + ES</text>
-    <text x="900" y="78" font-size="11" fill="#cbd5e1">full localization</text>
-    <text x="900" y="98" font-size="10" fill="#94a3b8">app + store listings</text>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.8s" fill="freeze"/>
+      <text x="100" y="52" font-size="28" font-weight="700" fill="#38bdf8">2</text>
+      <text x="100" y="78" font-size="11" fill="#cbd5e1">iOS + Android apps</text>
+      <text x="100" y="98" font-size="10" fill="#94a3b8">shipped from first commit</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.8s" fill="freeze"/>
+      <text x="300" y="52" font-size="28" font-weight="700" fill="#38bdf8">600+</text>
+      <text x="300" y="78" font-size="11" fill="#cbd5e1">commits in ~8 weeks</text>
+      <text x="300" y="98" font-size="10" fill="#94a3b8">patient, admin, web, lead-gen</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.8s" fill="freeze"/>
+      <text x="500" y="52" font-size="28" font-weight="700" fill="#38bdf8">550+</text>
+      <text x="500" y="78" font-size="11" fill="#cbd5e1">PRs on platform</text>
+      <text x="500" y="98" font-size="10" fill="#94a3b8">co-built with 1 engineer</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.8s" fill="freeze"/>
+      <text x="700" y="52" font-size="28" font-weight="700" fill="#38bdf8">10</text>
+      <text x="700" y="78" font-size="11" fill="#cbd5e1">written specs &amp; runbooks</text>
+      <text x="700" y="98" font-size="10" fill="#94a3b8">CRM, security, releases</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="0.8s" fill="freeze"/>
+      <text x="900" y="52" font-size="28" font-weight="700" fill="#38bdf8">EN+ES</text>
+      <text x="900" y="78" font-size="11" fill="#cbd5e1">full localization</text>
+      <text x="900" y="98" font-size="10" fill="#94a3b8">app + store listings</text>
+    </g>
   </g>
+  <circle cx="100" cy="20" r="3" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="300" cy="20" r="3" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="500" cy="20" r="3" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="700" cy="20" r="3" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" begin="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="900" cy="20" r="3" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" begin="2s" repeatCount="indefinite"/>
+  </circle>
 </svg>
