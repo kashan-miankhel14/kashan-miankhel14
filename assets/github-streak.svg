@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-labelledby="title">
   <title id="title">Availability and contact</title>
-  <rect width="900" height="64" rx="10" fill="#0f172a"/>
+  <rect width="900" height="64" rx="10" fill="#0f172a"/><circle cx="40" cy="32" r="6" fill="#22c55e"><animate attributeName="r" values="6;9;6" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite"/></circle>
   <text x="450" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#e2e8f0">Open to serious engineering opportunities · Remote / Lahore / Islamabad / Relocation</text>
   <text x="450" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">kashanmiankhel922@gmail.com · +92 333 1530855 · FAST NUCES BS Software Engineering 2026 · ISC2 CC</text>
 </svg>
