@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
   <title id="title">Kashan Saeed banner</title>
-  <desc id="desc">Software engineer focused on enterprise systems, cloud platforms, and applied AI</desc>
+  <desc id="desc">Full Stack and Mobile Product Engineer, AI Integrations, Cloud Delivery</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#0f172a"/>
@@ -11,7 +11,7 @@
   <rect width="1200" height="260" fill="url(#background)"/>
   <path d="M0 190 Q150 145 300 180 T600 170 T900 190 T1200 160 V260 H0 Z" fill="#ffffff" opacity="0.08"/>
   <path d="M0 215 Q150 175 300 210 T600 200 T900 220 T1200 190 V260 H0 Z" fill="#ffffff" opacity="0.08"/>
-  <text x="600" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Kashan Saeed</text>
-  <text x="600" y="158" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="500" fill="#e0f2fe">Software Engineer • Enterprise Systems • Cloud &amp; Platform • Applied AI</text>
-  <text x="600" y="205" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#bae6fd">Backend → Databases → Cloud → DevOps → AI → Systems</text>
+  <text x="600" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Kashan Saeed</text>
+  <text x="600" y="152" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" fill="#e0f2fe">Full Stack &amp; Mobile Product Engineer · AI Integrations · Cloud Delivery</text>
+  <text x="600" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#bae6fd">React Native / Expo · React / Next.js · .NET / Node / Python / Rust · Azure / CI/CD · OWASP MASVS</text>
 </svg>

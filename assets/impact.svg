@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="126" viewBox="0 0 1000 126" role="img" aria-labelledby="title">
+  <title id="title">Verified build impact at AEVOMD / ENCS Networks</title>
+  <rect width="1000" height="126" rx="10" fill="#0f172a"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="100" y="52" font-size="28" font-weight="700" fill="#38bdf8">2</text>
+    <text x="100" y="78" font-size="11" fill="#cbd5e1">iOS + Android apps</text>
+    <text x="100" y="98" font-size="10" fill="#94a3b8">shipped from first commit</text>
+    <text x="300" y="52" font-size="28" font-weight="700" fill="#38bdf8">600+</text>
+    <text x="300" y="78" font-size="11" fill="#cbd5e1">commits in ~8 weeks</text>
+    <text x="300" y="98" font-size="10" fill="#94a3b8">patient, admin, web, lead-gen</text>
+    <text x="500" y="52" font-size="28" font-weight="700" fill="#38bdf8">550+</text>
+    <text x="500" y="78" font-size="11" fill="#cbd5e1">PRs on MERN platform</text>
+    <text x="500" y="98" font-size="10" fill="#94a3b8">co-built with 1 engineer</text>
+    <text x="700" y="52" font-size="28" font-weight="700" fill="#38bdf8">10</text>
+    <text x="700" y="78" font-size="11" fill="#cbd5e1">written specs &amp; runbooks</text>
+    <text x="700" y="98" font-size="10" fill="#94a3b8">CRM, security, releases</text>
+    <text x="900" y="52" font-size="28" font-weight="700" fill="#38bdf8">EN + ES</text>
+    <text x="900" y="78" font-size="11" fill="#cbd5e1">full localization</text>
+    <text x="900" y="98" font-size="10" fill="#94a3b8">app + store listings</text>
+  </g>
+</svg>

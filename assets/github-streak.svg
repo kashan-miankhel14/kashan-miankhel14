@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="100" viewBox="0 0 495 100" role="img" aria-labelledby="title">
-  <title id="title">GitHub activity streak</title>
-  <rect width="495" height="100" rx="8" fill="#0d1117"/>
-  <rect x="0.5" y="0.5" width="494" height="99" rx="7.5" fill="none" stroke="#30363d"/>
-  <circle cx="42" cy="50" r="18" fill="none" stroke="#3fb950" stroke-width="5" stroke-dasharray="88" stroke-dashoffset="72"/>
-  <text x="78" y="45" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#c9d1d9">Current streak: 1 day</text>
-  <text x="78" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8b949e">Public contributions for kashan-miankhel14</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-labelledby="title">
+  <title id="title">Availability and contact</title>
+  <rect width="900" height="64" rx="10" fill="#0f172a"/>
+  <text x="450" y="27" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#e2e8f0">Open to serious engineering opportunities · Remote / Lahore / Islamabad / Relocation</text>
+  <text x="450" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#94a3b8">kashanmiankhel922@gmail.com · +92 333 1530855 · FAST NUCES BS Software Engineering 2026 · ISC2 CC</text>
 </svg>

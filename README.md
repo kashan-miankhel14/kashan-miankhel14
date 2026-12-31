@@ -4,17 +4,17 @@
 
 # Kashan Saeed
 
-### Full Stack Developer · Mobile & Web Products · Cloud Delivery
+### Full Stack & Mobile Product Engineer · AI Integrations · Cloud Delivery
 
 Rawalpindi / Islamabad, Pakistan · **Open to relocation and remote opportunities**
 
 [![LinkedIn](assets/social-linkedin.svg)](https://www.linkedin.com/in/kashan-saeed-942548375)
-[![Email](assets/social-email.svg)](mailto:kashan.miankhel@gmail.com)
+[![Email](assets/social-email.svg)](mailto:kashanmiankhel922@gmail.com)
 [![GitHub](assets/social-github.svg)](https://github.com/kashan-miankhel14)
 [![TryHackMe](assets/social-tryhackme.svg)](https://tryhackme.com/p/kashanmiankhel922)
 [![Hack The Box](assets/social-hackthebox.svg)](https://app.hackthebox.com/profile/kashansaeed14)
 
-[Download my resume](Kashan_Resume.pdf)
+[Download my resume](Kashan_Resume.pdf) · [Full experience write-up](EXPERIENCE.md) · [Repository index](REPOSITORY_INDEX.md)
 
 </div>
 
@@ -22,29 +22,39 @@ Rawalpindi / Islamabad, Pakistan · **Open to relocation and remote opportunitie
 
 ## About
 
-I build and ship production-minded software across **mobile, web, backend, cloud infrastructure, integrations, and security**. I care about the complete product: understanding the business workflow, building the system, releasing it to real users, and keeping it reliable after launch.
+I build and ship production-minded software across **mobile, web, backend, cloud infrastructure, integrations, AI, and security**. I care about the complete product: understanding the business workflow, writing the spec, building the system, releasing it to real users, and keeping it reliable after launch.
 
-My current work is centered on the AEVOMD patient platform, where I own major parts of the mobile and web product surface rather than working on isolated features.
+My current work centers on the **AEVOMD telehealth platform**, where I own major parts of the mobile and web product surface rather than isolated features — from two iOS/Android apps shipped from first commit to a MERN platform, CRM, EMR, payments, integrations, CI/CD and security hardening.
 
-## Current role
+<img width="100%" src="assets/impact.svg" alt="Verified build impact" />
 
-| | |
-|---|---|
-| **Role** | Full Stack Developer |
-| **Company** | AEVOMD / ENCS Networks |
-| **Location** | Rawalpindi / Islamabad, Pakistan |
-| **Since** | 2 November 2026 |
-| **Availability** | Open to relocation and remote opportunities |
+## Experience
 
-AEVOMD is a sister company of ENCS Networks. My work includes:
+### Full Stack Developer — AEVOMD / ENCS Networks
+*Rawalpindi / Islamabad, Pakistan · Nov 2026 – Present · Private telehealth product*
 
-- Built the **AEVOMD patient mobile application end to end** with React Native and Expo for both Android and iOS, including release workflows through Google Play Console and App Store Connect.
-- Built the **patient portal website** and the internal **admin application** for Android and iOS; the admin app is currently used internally through TestFlight.
-- Own the mobile application surface and contribute to the admin web portal, including the **SDR, nutrition, and EMR doctor modules**.
-- Integrated Microsoft Teams capabilities inside the app using **Azure Communication Services**, alongside Twilio, Sanas, Firebase notifications, Stripe, Square, and Microsoft Teams workflows.
-- Worked with **Azure VMs, Azure Blob Storage, Cloudinary, MongoDB, application security, validation, and deployment operations**.
-- Set up the organization’s Google Play developer account and built self-hosted GitHub Actions runners on Azure VMs when hosted-runner credits ran out.
-- Work across product, engineering, reviews, leads, and marketing workflows with strong knowledge of the business domain.
+- **Mobile ownership (sole developer):** Built and shipped the **AEVOMD patient app** for Android and iOS (React Native 0.88, Expo SDK 58, TypeScript) from first commit to **App Store + Google Play in under 6 weeks** — 224 commits, 225 merged PRs, 53k lines, 12+ versions (1.0 → 1.5.1) plus EAS OTA updates. Built the internal **staff/admin app** (TestFlight + Android, ~91k lines of TypeScript, 235 commits, 200+ PRs) to full parity with web admin across 20+ modules.
+- **Platform engineering (team of 2):** Co-built the MERN telehealth platform (React 19, Vite, Tailwind 4, Node.js/Express 5, MongoDB Atlas, Vercel) — 500+ commits and **550+ PRs in ~8 weeks**. Built the 26-page CRM functional spec and CRM module (lead pipeline, consent, SLA clocks, lead rotation), migrated medicine orders/subscriptions from Square to Stripe, and implemented EMR charting with ICD-10 encounters, Teams video visits and AI calling workflows.
+- **Native + integrations:** Wrote a custom **Swift + Kotlin native module** on the Azure Communication Services SDK for in-app Microsoft Teams video visits (PiP, background calls, audio routing); integrated Twilio, Sanas, Deepgram, Krisp, Stripe, Square, Cloudinary, Firebase, APNs/FCM/VoIP PushKit.
+- **AI & automation:** Shipped consent-gated AI features (meal-photo recognition, voice/barcode food logging, AI plan builders, suggested replies, translation). Built a Python lead-generation pipeline on a provisioned **Azure VM** (10 social platforms, ~2,800 posts/run LLM-qualified, contact enrichment, daily Excel workbook, budget guards, scheduled 8:00 AM ET).
+- **Security, CI/CD & delivery:** Hardened apps to **OWASP MASVS** (biometric app lock, screenshot blocking, root/jailbreak detection, safe deep links, keychain tokens); added CI security gates (Gitleaks, Semgrep, mobsfscan, CodeQL, Dependabot, npm audit, CSP, Vercel Firewall); set up **self-hosted GitHub Actions runners on Azure VMs** + macOS runners, EAS Build/Submit/Update, bundle budgets, and full English/Spanish localization including store listings.
+- **Documentation:** Authored 10 written specs and runbooks — 30-page business/system guide, 26-page CRM spec, 29-service vendor/cost audit, MongoDB Atlas M10 upgrade proposal, OWASP MASVS checklist, security controls doc, incident/release runbooks. 400+ PRs merged staging → production tracked in Linear.
+
+### Software Engineering Intern — UDL Distribution (Pvt.) Ltd.
+*Karachi, Pakistan · Jun 2026 – Sep 2026 · 3-month internship*
+
+- Implemented .NET and T-SQL sales-planning workflows, valuation-mismatch investigation, and **FBR Annexure C/I generation and reconciliation** checks; published sanitized SQL references: [FBR SQL Reconciliation](https://github.com/kashan-miankhel14/fbr-sql-reconciliation-internship) and [SQL Reporting & Reconciliation](https://github.com/kashan-miankhel14/sql-reporting-reconciliation-internship).
+- Built [PMT](https://github.com/kashan-miankhel14/pmt-internship) features (.NET 10 Clean Architecture API, Dapper/SQL Server, Next.js, SignalR, xUnit) and contributed to [ULink](https://github.com/kashan-miankhel14/ulink-internship) (.NET MAUI + shared C# core, Next.js, MongoDB, Firebase, Jest/Playwright).
+- Built sanitized [Pharma Demand Forecasting](https://github.com/kashan-miankhel14/pharma-demand-forecasting-internship) (Python, LightGBM, FastAPI), [PharmaScan Design](https://github.com/kashan-miankhel14/pharmascan-design-internship), [DBSV2 Supplier App Analysis](https://github.com/kashan-miankhel14/dbsv2-supplier-app-internship), and the [Internship Portfolio](https://github.com/kashan-miankhel14/internship-portfolio) index.
+- Configured Azure application components and CI/CD workflows for reproducible branch builds and deployments.
+
+### Contributor — MobShop (desktop product venture)
+*Oct 2026 · 8 commits in [IkramaShah/MobShop](https://github.com/IkramaShah/MobShop)*
+
+- Contributed to an Electron + React + TypeScript + Prisma + SQLite system for mobile-shop inventory, serialized/IMEI stock, purchasing, sales, returns, accounting and reporting.
+- Authored the **voice and extraction system**, bilingual voice transcript review, voice IMEI mapping, accounting voucher hardening, and the **image/OCR pipeline** (local + cloud fallback, bulk import, vision settings).
+
+See [EXPERIENCE.md](EXPERIENCE.md) for the full verified breakdown.
 
 ## Core stack
 
@@ -54,57 +64,47 @@ AEVOMD is a sister company of ENCS Networks. My work includes:
 
 </div>
 
-**Mobile:** React Native, Expo, Expo Go, TypeScript, JavaScript, Swift, Kotlin, APK, AAB, IPA
-**Web & backend:** React, Next.js, Node.js, .NET, C#, Python, REST APIs, SQL
-**Cloud & delivery:** Microsoft Azure, Azure VMs, Azure Blob Storage, Docker, GitHub Actions, self-hosted runners, CI/CD
-**Data & integrations:** MongoDB, Firebase, Cloudinary, Twilio, Sanas, Azure Communication Services, Microsoft Teams, Stripe, Square
-**AI & workflow:** AI agents, LLM integrations, Grok, Claude, Linear, Microsoft Excel
-**Security:** secure configuration, authentication and authorization, validation, secrets handling, and security-minded delivery
+**Mobile:** React Native, Expo SDK 58, Expo Router/Modules API, TypeScript, Swift, Kotlin, .NET MAUI, EAS Build/Submit/Update, OTA, APNs/FCM/VoIP PushKit  
+**Web & backend:** React 19, Next.js, Vite, Tailwind CSS 4, shadcn/ui, Node.js, Express 5, .NET 10 / C#, ASP.NET Core, Dapper, Python, FastAPI, REST APIs, SignalR, WebSockets, Rust  
+**Data & integrations:** MongoDB/Mongoose/Atlas, SQL Server/T-SQL, SQLite/Prisma, Firebase, Azure Communication Services, Microsoft Teams, Twilio, Sanas, Deepgram, Krisp, Stripe, Square, Cloudinary, Apify, Firecrawl  
+**Cloud & delivery:** Microsoft Azure (VMs, Blob, ACS), Vercel, Docker, Kubernetes, GitHub Actions (self-hosted + macOS runners), App Store Connect, Google Play Console  
+**AI & security:** LLM integrations, RAG, MCP-style tool servers, agents, Claude/Gemini/Grok APIs, OWASP MASVS, Gitleaks, Semgrep, mobsfscan, CodeQL, Dependabot, CSP, MFA, RBAC, JWT  
+**Testing:** xUnit, Jest, Playwright, pytest, ruff, pyright
 
-## Selected builds
+## Selected public repositories
 
-### AEVOMD patient platform — private product
+| Repository | What it demonstrates |
+|---|---|
+| [RusPipe](https://github.com/kashan-miankhel14/RusPipe) | Self-hosted CI/CD engine in Rust (Tokio, Axum, Docker, gRPC, WebSockets, DAG, secret masking, Prometheus metrics) |
+| [rustwatch](https://github.com/kashan-miankhel14/rustwatch) | Self-hosted Rust-powered server monitoring with lightweight agents |
+| [pmt-internship](https://github.com/kashan-miankhel14/pmt-internship) | Full-stack PM platform: .NET 10 Clean Architecture API, Dapper/SQL Server, Next.js, SignalR, xUnit |
+| [ulink-internship](https://github.com/kashan-miankhel14/ulink-internship) | .NET MAUI client + shared C# core + Next.js web backend, MongoDB/Firebase, CI |
+| [fbr-sql-reconciliation-internship](https://github.com/kashan-miankhel14/fbr-sql-reconciliation-internship) | Sanitized T-SQL FBR Annexure C/I generation and reconciliation pipeline |
+| [sql-reporting-reconciliation-internship](https://github.com/kashan-miankhel14/sql-reporting-reconciliation-internship) | Parameterized SQL Server reporting, stock-ledger and reconciliation patterns |
+| [pharma-demand-forecasting-internship](https://github.com/kashan-miankhel14/pharma-demand-forecasting-internship) | Leakage-aware LightGBM forecasting + FastAPI endpoint + pytest |
+| [pharmascan-design-internship](https://github.com/kashan-miankhel14/pharmascan-design-internship) | Privacy-focused prescription/label OCR design baseline with ADRs |
+| [dbsv2-supplier-app-internship](https://github.com/kashan-miankhel14/dbsv2-supplier-app-internship) | Sanitized DBSV2 supplier-app analysis and design |
+| [internship-portfolio](https://github.com/kashan-miankhel14/internship-portfolio) | Public index and security policy for all internship workstreams |
+| [Insurance-Ai-Hub](https://github.com/kashan-miankhel14/Insurance-Ai-Hub) | AI chatbot insurance platform (TypeScript, Azure, Kubernetes, Supabase) |
+| [9-Micorservices-BookStore](https://github.com/kashan-miankhel14/9-Micorservices-BookStore) | TypeScript microservices with Docker/Kubernetes |
+| [kashan-portfolio-website](https://github.com/kashan-miankhel14/kashan-portfolio-website) | Personal portfolio built with React, TypeScript, Vite and Express |
 
-End-to-end patient mobile product for Android and iOS, plus the patient web portal, internal admin app, and contributions to the admin web portal. Includes communications, notifications, payments, cloud storage, business workflows, and production release ownership.
+Full catalog: [REPOSITORY_INDEX.md](REPOSITORY_INDEX.md) · [GITHUB_PROFILE_PLAN.md](GITHUB_PROFILE_PLAN.md)
 
-### MobShop — private product venture
+## Certifications & learning archive
 
-Co-built a complete desktop product for real-world mobile-shop operations, covering inventory, serialized and IMEI stock, purchasing, sales, returns, accounting, reporting, and voice-assisted workflows.
-
-### [RustPipe](https://github.com/kashan-miankhel14/RusPipe)
-
-A self-hosted CI/CD pipeline engine in Rust with pipeline-as-code, local and Docker execution, DAG scheduling, WebSocket logs, persistence, artifact caching, secret masking, GitHub status checks, and distributed runner work.
-
-### [PMT](https://github.com/kashan-miankhel14/pmt-internship)
-
-An enterprise project-management platform with a .NET Clean Architecture API, SQL Server/Dapper, secure authentication, migrations, SignalR, Next.js, testing, and an AI/RAG integration boundary.
-
-### [ULink](https://github.com/kashan-miankhel14/ulink-internship)
-
-A full-stack communication and workspace product combining a Next.js web application and .NET MAUI mobile client with MongoDB-backed features, authentication, realtime patterns, and file workflows.
-
-## Engineering strengths
-
-| Product ownership | Systems thinking | Delivery mindset |
-|---|---|---|
-| Translate business workflows into usable products | Connect mobile, web, APIs, data, cloud, and integrations | Build, validate, secure, deploy, and support the result |
-| Comfortable owning a feature or an entire application surface | Understand trade-offs across product and infrastructure | Automate releases and keep environments practical |
-
-## Security and learning archive
-
-- [Security notes](notes/)
-- [Tool references](tools/)
-- [CTF and penetration-testing writeups](writeups/)
-- [Certificates and achievements](certificates/)
+- **ISC2 Certified in Cybersecurity (CC)** — [Domain 1](certificates/CC-Domain_1.pdf) · [Domain 2](certificates/CC-Domain_2.pdf) · [Domain 3](certificates/CC-Domain_3.pdf)
+- **Cisco Introduction to Cybersecurity** and **Introduction to Critical Infrastructure Protection (CIP)** — [certificates](certificates/README.md)
+- [Security notes](notes/) · [Tool references](tools/) · [CTF and penetration-testing writeups](writeups/) · [TryHackMe](https://tryhackme.com/p/kashanmiankhel922) (Jr. Penetration Tester path) · [Hack The Box](https://app.hackthebox.com/profile/kashansaeed14)
 
 <div align="center">
 
-<img height="170" src="assets/github-stats.svg" alt="Kashan's GitHub statistics" />
-<img height="170" src="assets/top-languages.svg" alt="Top languages" />
+<img height="170" src="assets/github-stats.svg" alt="Verified build statistics" />
+<img height="170" src="assets/top-languages.svg" alt="Primary technologies" />
 
 <br />
 
-<img src="assets/github-streak.svg" alt="GitHub contribution streak" />
+<img src="assets/github-streak.svg" alt="Availability" />
 
 ### Building useful systems, shipping real products, and staying curious.
 
@@ -113,7 +113,7 @@ A full-stack communication and workspace product combining a Next.js web applica
 <br />
 
 [![LinkedIn](assets/social-linkedin.svg)](https://www.linkedin.com/in/kashan-saeed-942548375)
-[![Email](assets/social-email.svg)](mailto:kashan.miankhel@gmail.com)
+[![Email](assets/social-email.svg)](mailto:kashanmiankhel922@gmail.com)
 
 </div>
 
