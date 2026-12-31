@@ -16,6 +16,19 @@ Rawalpindi / Islamabad, Pakistan · **Open to relocation and remote opportunitie
 
 [Download my resume](Kashan_Resume.pdf) · [Full experience write-up](EXPERIENCE.md) · [Repository index](REPOSITORY_INDEX.md)
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
 </div>
 
 ---
@@ -27,6 +40,14 @@ I build and ship production-minded software across **mobile, web, backend, cloud
 My current work centers on the **AEVOMD telehealth platform**, where I own major parts of the mobile and web product surface rather than isolated features — from two iOS/Android apps shipped from first commit to a MERN platform, CRM, EMR, payments, integrations, CI/CD and security hardening.
 
 <img width="100%" src="assets/impact.svg" alt="Verified build impact" />
+
+## Currently
+
+- 🔭 Building and shipping the **AEVOMD telehealth platform** (mobile + web + AI + integrations).
+- 🛠️ Maintaining the **career-scout-agents** and **job-search-automation** repos (self-hosted job radar, 77+ sources).
+- 🌱 Deepening: React Native performance, cloud/DevOps (Azure, Docker, Kubernetes), AI agents & RAG.
+- 👯 Open to: remote / relocation / serious engineering roles, internships, and collaborations.
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/kashan-saeed-942548375) · [kashanmiankhel922@gmail.com](mailto:kashanmiankhel922@gmail.com)
 
 ## Experience
 
@@ -118,5 +139,7 @@ Full catalog: [REPOSITORY_INDEX.md](REPOSITORY_INDEX.md) · [GITHUB_PROFILE_PLAN
 [![Email](assets/social-email.svg)](mailto:kashanmiankhel922@gmail.com)
 
 </div>
+
+*Profile last refreshed: 2027-01-01. All metrics are verified from shipped work; see [EXPERIENCE.md](EXPERIENCE.md) for sources.*
 
 <img width="100%" src="assets/footer.svg" alt="Footer" />
