@@ -76,6 +76,7 @@ See [EXPERIENCE.md](EXPERIENCE.md) for the full verified breakdown.
 | Repository | What it demonstrates |
 |---|---|
 | [RusPipe](https://github.com/kashan-miankhel14/RusPipe) | Self-hosted CI/CD engine in Rust (Tokio, Axum, Docker, gRPC, WebSockets, DAG, secret masking, Prometheus metrics) |
+| [career-scout-agents](https://github.com/kashan-miankhel14/career-scout-agents) | Self-hosted multi-agent job radar: 9 agents (ATS hunter, remote feeds, PK boards, LinkedIn jobs/posts, AI digest, auto-tailor, interview prep, tracker), SQLite, systemd timers, GitHub Actions — no paid APIs |
 | [rustwatch](https://github.com/kashan-miankhel14/rustwatch) | Self-hosted Rust-powered server monitoring with lightweight agents |
 | [pmt-internship](https://github.com/kashan-miankhel14/pmt-internship) | Full-stack PM platform: .NET 10 Clean Architecture API, Dapper/SQL Server, Next.js, SignalR, xUnit |
 | [ulink-internship](https://github.com/kashan-miankhel14/ulink-internship) | .NET MAUI client + shared C# core + Next.js web backend, MongoDB/Firebase, CI |
