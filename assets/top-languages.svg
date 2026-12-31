@@ -4,10 +4,10 @@
   <rect x="0.5" y="0.5" width="494" height="175" rx="7.5" fill="none" stroke="#30363d"/>
   <text x="20" y="28" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#58a6ff">Primary Technology Focus</text>
   <g font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#c9d1d9">
-    <text x="20" y="56">TypeScript / JavaScript</text><rect x="215" y="46" width="230" height="12" rx="6" fill="#21262d"/><rect x="215" y="46" width="220" height="12" rx="6" fill="#3178c6"/>
-    <text x="20" y="83">React Native / Expo</text><rect x="215" y="73" width="230" height="12" rx="6" fill="#21262d"/><rect x="215" y="73" width="185" height="12" rx="6" fill="#0ea5e9"/>
-    <text x="20" y="110">C# / .NET / T-SQL</text><rect x="215" y="100" width="230" height="12" rx="6" fill="#21262d"/><rect x="215" y="100" width="165" height="12" rx="6" fill="#68217a"/>
-    <text x="20" y="137">Python / Rust</text><rect x="215" y="127" width="230" height="12" rx="6" fill="#21262d"/><rect x="215" y="127" width="130" height="12" rx="6" fill="#dea584"/>
-    <text x="20" y="162">Azure / CI/CD / Security</text><rect x="215" y="152" width="230" height="12" rx="6" fill="#21262d"/><rect x="215" y="152" width="150" height="12" rx="6" fill="#22c55e"/>
+    <text x="20" y="56">TypeScript / JavaScript</text><rect x="215" y="46" width="0" height="12" rx="6" fill="#3178c6"><animate attributeName="width" from="0" to="220" dur="0.9s" fill="freeze"/></rect>
+    <text x="20" y="83">React Native / Expo</text><rect x="215" y="73" width="0" height="12" rx="6" fill="#0ea5e9"><animate attributeName="width" from="0" to="185" dur="0.9s" begin="0.15s" fill="freeze"/></rect>
+    <text x="20" y="110">C# / .NET / T-SQL</text><rect x="215" y="100" width="0" height="12" rx="6" fill="#68217a"><animate attributeName="width" from="0" to="165" dur="0.9s" begin="0.3s" fill="freeze"/></rect>
+    <text x="20" y="137">Python / Rust</text><rect x="215" y="127" width="0" height="12" rx="6" fill="#dea584"><animate attributeName="width" from="0" to="130" dur="0.9s" begin="0.45s" fill="freeze"/></rect>
+    <text x="20" y="162">Azure / CI/CD / Security</text><rect x="215" y="152" width="0" height="12" rx="6" fill="#22c55e"><animate attributeName="width" from="0" to="150" dur="0.9s" begin="0.6s" fill="freeze"/></rect>
   </g>
 </svg>

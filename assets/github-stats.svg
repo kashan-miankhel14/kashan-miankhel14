@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="176" viewBox="0 0 495 176" role="img" aria-labelledby="title">
-  <title id="title">Verified build statistics (project work, not GitHub API counters)</title>
+  <title id="title">Verified build statistics</title>
   <rect width="495" height="176" rx="8" fill="#0d1117"/>
   <rect x="0.5" y="0.5" width="494" height="175" rx="7.5" fill="none" stroke="#30363d"/>
   <text x="20" y="28" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#58a6ff">Verified Build Statistics</text>
@@ -7,11 +7,32 @@
   <line x1="171" y1="45" x2="171" y2="154" stroke="#30363d" stroke-opacity="0.5"/>
   <line x1="322" y1="45" x2="322" y2="154" stroke="#30363d" stroke-opacity="0.5"/>
   <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-    <text x="95" y="75" font-size="20" font-weight="700" fill="#c9d1d9">600+</text><text x="95" y="94" font-size="11" fill="#8b949e">Commits (8 wks)</text>
-    <text x="246" y="75" font-size="20" font-weight="700" fill="#c9d1d9">550+</text><text x="246" y="94" font-size="11" fill="#8b949e">PRs on platform</text>
-    <text x="397" y="75" font-size="20" font-weight="700" fill="#c9d1d9">10</text><text x="397" y="94" font-size="11" fill="#8b949e">Specs / runbooks</text>
-    <text x="95" y="138" font-size="20" font-weight="700" fill="#c9d1d9">2</text><text x="95" y="157" font-size="11" fill="#8b949e">Shipped apps</text>
-    <text x="246" y="138" font-size="20" font-weight="700" fill="#c9d1d9">~144k</text><text x="246" y="157" font-size="11" fill="#8b949e">Lines of TS</text>
-    <text x="397" y="138" font-size="20" font-weight="700" fill="#c9d1d9">30</text><text x="397" y="157" font-size="11" fill="#8b949e">Public repos</text>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" fill="freeze"/>
+      <text x="95" y="75" font-size="20" font-weight="700" fill="#c9d1d9">600+</text><text x="95" y="94" font-size="11" fill="#8b949e">Commits (8 wks)</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.6s" fill="freeze"/>
+      <text x="246" y="75" font-size="20" font-weight="700" fill="#c9d1d9">550+</text><text x="246" y="94" font-size="11" fill="#8b949e">PRs on platform</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.6s" fill="freeze"/>
+      <text x="397" y="75" font-size="20" font-weight="700" fill="#c9d1d9">10</text><text x="397" y="94" font-size="11" fill="#8b949e">Specs / runbooks</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.6s" fill="freeze"/>
+      <text x="95" y="138" font-size="20" font-weight="700" fill="#c9d1d9">2</text><text x="95" y="157" font-size="11" fill="#8b949e">Shipped apps</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.6s" fill="freeze"/>
+      <text x="246" y="138" font-size="20" font-weight="700" fill="#c9d1d9">~144k</text><text x="246" y="157" font-size="11" fill="#8b949e">Lines of TS</text>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.6s" fill="freeze"/>
+      <text x="397" y="138" font-size="20" font-weight="700" fill="#c9d1d9">30</text><text x="397" y="157" font-size="11" fill="#8b949e">Public repos</text>
+    </g>
   </g>
+  <circle cx="95" cy="60" r="3" fill="#58a6ff">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="246" cy="60" r="3" fill="#58a6ff">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="397" cy="60" r="3" fill="#58a6ff">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
 </svg>
