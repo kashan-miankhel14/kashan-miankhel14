@@ -1,6 +1,12 @@
 # GitHub Profile Improvement Plan — Kashan Saeed
 
-Local folder `kashan-miankhel14` has been updated (README, EXPERIENCE.md, REPOSITORY_INDEX.md, SVGs, resume PDF). **github.com is currently signed out in the connected Chrome and `gh` CLI is not installed/authenticated**, so remote changes have NOT been pushed yet. This file contains the exact copy-paste values to apply once signed in (or tell me to apply them after you sign in).
+**STATUS (2027-01-01): APPLIED & LIVE on github.com/kashan-miankhel14.**
+- Local folder committed (`e34c8e3`) and pushed to `main`.
+- Profile bio, name, location and website updated via authenticated `gh` API.
+- 47 repository description/topic updates applied (all 24 described repos + top-ics), fixing typos and "About me 🫠".
+- **Remaining manual item:** GitHub's API has no mutation to reorder pinned repositories — swap 2–3 pins in the GitHub mobile app / web UI to match the recommended 6 below.
+
+Original plan below (kept for reference):
 
 ## 1. Profile settings → github.com/settings/profile
 | Field | Value to set |
