@@ -76,6 +76,7 @@ See [EXPERIENCE.md](EXPERIENCE.md) for the full verified breakdown.
 | Repository | What it demonstrates |
 |---|---|
 | [RusPipe](https://github.com/kashan-miankhel14/RusPipe) | Self-hosted CI/CD engine in Rust (Tokio, Axum, Docker, gRPC, WebSockets, DAG, secret masking, Prometheus metrics) |
+| [job-search-automation](https://github.com/kashan-miankhel14/job-search-automation) | Self-hosted job-search OS: 77-source career scout (Greenhouse/Lever/Ashby/Workable/LinkedIn/Rozee/Indeed/gov portals), SQLite job DB (4,063+), daily digest, resume variant picker, atomic application logger with duplicate guard, LinkedIn-posts cleaner, 7 LaTeX resume templates |
 | [career-scout-agents](https://github.com/kashan-miankhel14/career-scout-agents) | Self-hosted multi-agent job radar: 9 agents (ATS hunter, remote feeds, PK boards, LinkedIn jobs/posts, AI digest, auto-tailor, interview prep, tracker), SQLite, systemd timers, GitHub Actions — no paid APIs |
 | [rustwatch](https://github.com/kashan-miankhel14/rustwatch) | Self-hosted Rust-powered server monitoring with lightweight agents |
 | [pmt-internship](https://github.com/kashan-miankhel14/pmt-internship) | Full-stack PM platform: .NET 10 Clean Architecture API, Dapper/SQL Server, Next.js, SignalR, xUnit |
